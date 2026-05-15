@@ -1,0 +1,350 @@
+/*
+Theme Name: My-Theme
+Text Domain: My-Theme
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    width: 100%;
+}
+
+aside {
+    width: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: inset 0 0 5px #9f9f9f, 0 0 5px #9f9f9f;
+    border-radius: 2rem;
+}
+
+aside a {
+    color: #000000;
+    display: block;
+    margin-bottom: 1rem;
+    text-decoration-line: underline;
+}
+
+.search-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.search-field, .search-submit {
+    padding: .5rem;
+}
+
+footer {
+    background-color: #333;
+    color: #000000;
+    padding: 1rem;
+    margin-top: 2rem;
+    text-align: center;
+    width: 100%;
+    background-image: url('images/Banner-footer.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 2rem;
+}
+
+.footer-nav {
+    margin-bottom: 20px;
+}
+
+.footer-menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+}
+
+.footer-menu a {
+    text-decoration: none;
+    color: #666;
+}
+
+.footer-menu a:hover {
+    color: #000;
+}
+
+
+#popup-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+
+    padding: 1rem;
+}
+
+#popup-box {
+    width: 100%;
+    max-width: 420px;
+
+    padding: 2rem;
+
+    background-image: url('images/Banner-footer.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    border-radius: 2rem;
+
+    text-align: center;
+
+    color: #333;
+
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15),
+    0 0 25px rgba(236, 47, 132, 0.3);
+
+    position: relative;
+
+    animation: popupAppear 0.35s ease;
+}
+
+
+#popup-box h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+
+    color: #000;
+
+    line-height: 1.2;
+}
+
+
+.popup-text {
+    font-size: 1.1rem;
+
+    margin-bottom: 1.5rem;
+
+    color: #333;
+}
+
+
+.promo-code {
+    background-color: rgba(255, 255, 255, 0.8);
+
+    padding: 1rem;
+
+    border-radius: 1rem;
+
+    font-size: 1.5rem;
+    font-weight: bold;
+
+    color: #ec2f84;
+
+    margin-bottom: 1rem;
+
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+
+.small-text {
+    font-size: 0.9rem;
+    color: #444;
+}
+
+
+#close-popup {
+    position: absolute;
+
+    top: 12px;
+    right: 12px;
+
+    width: 35px;
+    height: 35px;
+
+    border: none;
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    background-color: #ec2f84;
+
+    color: #fff;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    transition: 0.2s ease;
+}
+
+#close-popup:hover {
+    transform: scale(1.1);
+}
+
+
+@keyframes popupAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.page-header {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+    justify-content: space-between;
+    background-image: url('images/Banner-footer.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    border-radius: 2rem;
+}
+
+.header-top-left,
+.header-top-right {
+    text-align: center;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+.page-header nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0 1rem 0 0;
+    margin: 0;
+    width: 100%;
+    justify-content: space-around;
+}
+
+.page-header nav ul li a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 1rem;
+    background-color: #ec2f84;
+    white-space: nowrap;
+    margin-left: 0.5rem;
+    border-radius: 6px;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 20rem;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #000000;
+    text-align: center;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #000;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 2rem;
+}
+
+.products h2 {
+    width: 100%;
+}
+
+.products {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.product {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    padding: 1rem;
+    background-color: #fff;
+    margin-bottom: 2rem;
+    border-radius: 2rem;
+}
+
+.product img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 2rem;
+}
+
+.wp-block-image img {
+    border-radius: 2rem;
+}
+
+@media (min-width: 768px) {
+    main {
+        width: 75%;
+    }
+
+    aside {
+        width: 25%;
+        margin-top: 4.7rem;
+        margin-bottom: 2rem;
+    }
+
+    .header-top-left,
+    .header-top-right {
+        display: flex;
+        align-items: center;
+        margin-bottom: 2rem;
+        width: auto;
+    }
+
+    .hero {
+        height: auto;
+    }
+
+    .product {
+        flex: 0 0 calc(33.333% - 2rem);
+        margin-right: 2rem;
+    }
+}
